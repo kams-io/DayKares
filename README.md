@@ -102,3 +102,15 @@ DayKares/
 ## Clearing seed data
 
 Drop the `daycares` collection in MongoDB (or the whole `daykares` database) and restart the API to re-seed.
+
+## Push to GitHub and open a PR
+
+1. Install and log in: `brew install gh` then `gh auth login`.
+2. From the repo root:
+
+```bash
+chmod +x scripts/push-github.sh
+./scripts/push-github.sh
+```
+
+This creates **`USER/DayKares`** (if missing), pushes **`main`** and **`feat/ci`**, and opens a pull request **feat/ci → main** (CI workflow). To use another repo name: `./scripts/push-github.sh MyRepoName`.
